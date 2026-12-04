@@ -1,0 +1,16 @@
+$kind: http-request
+description: ""
+url: ""
+method: GET
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: "{\r
+
+    \    \"plain_text\": \"HUTECH\",\r
+
+    \    \"key\": \"3\"\r
+
+    }"
+order: 1000
