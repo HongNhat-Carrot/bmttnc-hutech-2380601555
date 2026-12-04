@@ -1,7 +1,8 @@
 $kind: http-request
+name: "{{base_url}}/vigenere/encrypt"
 description: ""
-url: ""
-method: GET
+url: "{{base_url}}/vigenere/encrypt"
+method: POST
 headers:
   Content-Type: application/json
 body:
@@ -10,7 +11,7 @@ body:
 
     \    \"plain_text\": \"HUTECH\",\r
 
-    \    \"key\": \"3\"\r
+    \    \"key\": \"ABC\"\r
 
     }"
 order: 1000

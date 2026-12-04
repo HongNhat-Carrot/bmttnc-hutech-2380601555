@@ -1,7 +1,7 @@
 $kind: http-request
 name: Untitled Request
 description: ""
-url: ""
+url: "{{base_url}}/caesar/decrypt"
 method: POST
 headers:
   Content-Type: application/json
